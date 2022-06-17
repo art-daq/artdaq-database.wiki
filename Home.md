@@ -8,9 +8,9 @@
 
 1\. Upgrade to mongodb v4_0\_8a.  
 2. Include mongo-cxx-driver into the artdaq_database package.  
-https://cdcvs.fnal.gov/redmine/projects/artdaq-utilities/repository/database/entry/built-in/BuiltinMONGOCXX.cmake?utf8=%E2%9C%93&rev=v1_04_71  
+https://github.com/art-daq/artdaq-utilities/repository/database/entry/built-in/BuiltinMONGOCXX.cmake?utf8=%E2%9C%93&rev=v1_04_71  
 3. Add a patch to mongo-cxx-driver to allow dots in key names.  
-https://cdcvs.fnal.gov/redmine/projects/artdaq-utilities/repository/database/entry/built-in/mongocxx.patch?utf8=%E2%9C%93&rev=v1_04_71  
+https://github.com/art-daq/artdaq-utilities/repository/database/entry/built-in/mongocxx.patch?utf8=%E2%9C%93&rev=v1_04_71  
 4. Add c7 and e19 builds.  
 5. Add s82 builds.
 
